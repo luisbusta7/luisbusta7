@@ -66,7 +66,7 @@ Here are some ideas to get you started:
 
 <div align="center">
  
-  <img src="https://img.shields.io/static/v1?message=bustak0975.&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=plastic" height="33" alt="discord logo"  />
+  <img src="https://img.shields.io/static/v1?message=bustak0975&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=plastic" height="33" alt="discord logo"  />
   <img src="https://img.shields.io/static/v1?message=lmbusta84@gmail.com&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=plastic" height="33" alt="gmail logo"  />
   <img src="https://img.shields.io/static/v1?message=671485259&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=plastic" height="33" alt="whatsapp logo"  />
 </div>
