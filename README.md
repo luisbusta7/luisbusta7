@@ -1,5 +1,48 @@
-## Hi! 👋 I´m Luis Bustamante and I´m currently learning Master in Full Stack. <br> Developer in training with 1 year of experience learning programming. <br> I stand out for my enthusiasm, perserverance and commitment to doing things right.
 
+# 👋 Hi there! I'm a Full Stack Master Student. Developer in training with 1 year of experience learning programming.
+
+Welcome to my GitHub profile!  
+I'm currently a **Master's student in Full Stack Development**, focused on building solid, clean, and scalable applications while continuously improving my skills 🚀
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **perseverant, curious, and highly motivated person** with a strong desire to learn and grow in the world of software development.
+
+I enjoy:
+- 🧠 Understanding how things work under the hood  
+- 🔍 Exploring new technologies and tools  
+- 🛠️ Building projects step by step, always aiming to do things **the right way**
+- 📚 Learning every day and improving through practice and feedback  
+
+I believe that consistency, curiosity, and attention to detail are key to becoming a great developer—and I apply that mindset to everything I do.
+
+---
+
+## 💡 What I'm Working On
+
+- 🌐 Full Stack projects (Frontend & Backend)
+- ⚙️ Improving my programming fundamentals
+- 🧪 Writing cleaner, more maintainable code
+- 🔁 Learning from mistakes and refactoring to improve
+
+---
+
+## 🎯 My Goals
+
+- Become a well-rounded **Full Stack Developer**
+- Write code that is not only functional, but also readable and scalable
+- Keep learning, building, and challenging myself every day
+
+---
+
+## 📫 Let's Connect
+
+Feel free to explore my repositories and follow my journey.  
+I'm always open to learning, collaborating, and growing as a developer 🤝
+
+Thanks for stopping by! 😊
 
 <!--
 **luisbusta7/luisbusta7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
