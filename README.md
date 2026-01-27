@@ -1,5 +1,4 @@
-## Hi! 👋 I´m Luis Bustamante and I´m currently learning Master in Full Stack. Developer in training with 1 year of experience learning programming. 👋
-# I stand out for my enthusiasm, perserverance and commitment to doing things right.
+## Hi! 👋 I´m Luis Bustamante and I´m currently learning Master in Full Stack. <br> Developer in training with 1 year of experience learning programming. <br> I stand out for my enthusiasm, perserverance and commitment to doing things right.
 
 
 <!--
@@ -16,5 +15,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<h1 align="left">👋Hi! I´m Luis Fernando Franco Morales <br>🌱 I’m currently learning: Master in Full Stack & Artificial Intelligence (Conquer Blocks).<br>👋 Developer in training with 1 year of experience learning programming.<br>🔍 Main interests: Backend and Data.<br>💡 I stand out for my enthusiasm, perseverance, and commitment to doing things right.<br>🎯 Professional goal: full transition to the tech sector as a developer.</h1>
+
 
