@@ -1,121 +1,161 @@
 
-# 👋 Hi there! I'm a Full Stack Master Student. Developer in training with 1 year of experience learning programming.
+<div align="center">
 
-Welcome to my GitHub profile!  
-I'm currently a **Master's student in Full Stack Development**, focused on building solid, clean, and scalable applications while continuously improving my skills 🚀
+# Hi, I'm Luis Bustamante 👋
+
+### Full Stack Developer | Entrepreneur | AI Development Student
+
+*Building software that solves real-world problems.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-bustamante-6178b840a/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/luisbusta7)
+
+[🇬🇧 English](#english) · [🇪🇸 Español](#español)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## English
 
-I'm a **perseverant, curious, and highly motivated person** with a strong desire to learn and grow in the world of software development.
+### 👨‍💻 About me
 
-I enjoy:
-- 🧠 Understanding how things work under the hood  
-- 🔍 Exploring new technologies and tools  
-- 🛠️ Building projects step by step, always aiming to do things **the right way**
-- 📚 Learning every day and improving through practice and feedback  
+I'm an entrepreneur and Full Stack Developer based in Spain, combining business experience with a passion for technology and software development.
 
-I believe that consistency, curiosity, and attention to detail are key to becoming a great developer—and I apply that mindset to everything I do.
+Having completed the coursework of my **Master's in Full Stack Development at Conquer Blocks**, I'm currently working on my final master's project while expanding my knowledge through a **Master's in AI-powered Development at The Big School**.
 
----
+My professional background gives me a different perspective on software: I don't just focus on how to build applications, but also on understanding why they are needed and what problems they can solve.
 
-## 💡 What I'm Working On
+I'm particularly interested in:
 
-- 🌐 Full Stack projects (Frontend & Backend)
-- ⚙️ Improving my programming fundamentals
-- 🧪 Writing cleaner, more maintainable code
-- 🔁 Learning from mistakes and refactoring to improve
+- Full Stack web development.
+- Backend development with Python and Django.
+- Artificial intelligence applied to software development.
+- Business process automation.
+- Building practical, scalable and maintainable applications.
 
----
-
-## 🎯 My Goals
-
-- Become a well-rounded **Full Stack Developer**
-- Write code that is not only functional, but also readable and scalable
-- Keep learning, building, and challenging myself every day
+I'm open to professional opportunities, freelance projects and collaborations that allow me to keep growing as a developer.
 
 ---
 
-## 📫 Let's Connect
+## Español
 
-Feel free to explore my repositories and follow my journey.  
-I'm always open to learning, collaborating, and growing as a developer 🤝
+### 👨‍💻 Sobre mí
 
-Thanks for stopping by! 😊
+Soy empresario y desarrollador Full Stack, y combino mi experiencia en el mundo empresarial con mi pasión por la tecnología y el desarrollo de software.
 
-<!--
-**luisbusta7/luisbusta7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+He completado la formación del **Máster en Desarrollo Full Stack de Conquer Blocks** y actualmente estoy realizando mi proyecto final de máster, mientras continúo ampliando mis conocimientos con un **Máster en Desarrollo con Inteligencia Artificial en The Big School**.
 
-Here are some ideas to get you started:
+Mi trayectoria empresarial me aporta una perspectiva diferente del desarrollo: no solo me interesa cómo construir aplicaciones, sino también comprender por qué son necesarias y qué problemas pueden resolver.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mis principales áreas de interés son:
 
-###
+- Desarrollo web Full Stack.
+- Desarrollo backend con Python y Django.
+- Inteligencia artificial aplicada al desarrollo de software.
+- Automatización de procesos empresariales.
+- Creación de aplicaciones útiles, escalables y mantenibles.
+
+Estoy abierto a oportunidades profesionales, proyectos freelance y colaboraciones que me permitan seguir creciendo como desarrollador.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+[![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,ts,react,bootstrap)](https://skillicons.dev)
+
+### Backend
+
+[![Backend](https://skillicons.dev/icons?i=python,django)](https://skillicons.dev)
+
+### Databases
+
+[![Databases](https://skillicons.dev/icons?i=postgres,sqlite)](https://skillicons.dev)
+
+### Development & Tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,vscode,bash,apple)](https://skillicons.dev)
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+---
+
+## 🚀 Featured Projects / Proyectos destacados
+
+### CRM System
+
+Customer management application with role-based access, analytics, interaction tracking and data export.
+
+Aplicación de gestión de clientes con control de acceso por roles, estadísticas, registro de interacciones y exportación de datos.
+
+**Stack:** Python · Django · PostgreSQL · Bootstrap
+
+[Source code](https://github.com/luisbusta7/proyecto-crm-basico) | [Live demo](https://luisbusta7.pythonanywhere.com/)
+
+### E-Commerce
+
+Online store with product catalogue, shopping cart, order management and simulated payments.
+
+Tienda online con catálogo de productos, carrito de compra, gestión de pedidos y pagos simulados.
+
+**Stack:** Python · Django · SQLite · Bootstrap
+
+[Source code](https://github.com/luisbusta7/proyecto-tienda-online) | [Live demo](https://luisbusta7tienda.pythonanywhere.com/)
+
+### Sudoku
+
+Interactive Sudoku game featuring a backtracking algorithm, difficulty levels, automated tests and local storage.
+
+Juego interactivo de Sudoku con algoritmo de backtracking, niveles de dificultad, pruebas automatizadas y almacenamiento local.
+
+**Stack:** React · JavaScript · Sass · Vite
+
+[Source code](https://github.com/luisbusta7/proyecto-sudoku-react) | [Live demo](https://luisbusta7.github.io/proyecto-sudoku-react/)
+
+### Customer Message Generator
+
+Progressive Web Application designed to simplify and improve customer communication in retail businesses.
+
+Aplicación web progresiva diseñada para simplificar y mejorar la comunicación con clientes en negocios comerciales.
+
+**Stack:** HTML · CSS · JavaScript · PWA
+
+[Source code](https://github.com/luisbusta7/generador-mensajes-clientes) | [Live demo](https://luisbusta7.github.io/generador-mensajes-clientes/)
+
+---
+
+## 🎓 Education / Formación
+
+| Program | Institution | Status |
+| --- | --- | --- |
+| Master's in Full Stack Development | Conquer Blocks | Final project in progress |
+| Master's in AI-powered Development | The Big School | In progress |
+
+---
+
+## 🌱 Currently Working On / Actualmente
+
+- 🎓 Completing my Full Stack master's final project.
+- 🤖 Exploring AI-powered software development.
+- ⚙️ Improving my backend development skills.
+- 🚀 Building applications focused on real business needs.
+
+---
+
+## 📫 Let's Connect / Contacto
+
+Open to professional opportunities, freelance projects and technology collaborations.
+
+Abierto a oportunidades profesionales, proyectos freelance y colaboraciones tecnológicas.
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-bustamante-6178b840a/)
+
+---
 
 <div align="center">
-  <img height="200" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"  />
+
+*"The best software is not just the one that works, but the one that solves a real problem."*
+
 </div>
-
-###
-
-<div align="center">
-  <img height="325" src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="61" alt="python logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" height="61" alt="vscode logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="61" alt="windows8 logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="61" alt="photoshop logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="61" alt="linux logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="61" alt="linkedin logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original-wordmark.svg" height="61" alt="google logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain-wordmark.svg" height="61" alt="git logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" height="61" alt="github logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="61" alt="docker logo"  />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-plain-wordmark.svg" height="61" alt="android logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img height="305" src="https://private-user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjkwNDU3NjksIm5iZiI6MTc2OTA0NTQ2OSwicGF0aCI6Ii83NDAzODE5MC8yNDE3NjU0NDAtODA3Mjg4MjAtZTA2Yi00Zjk2LTljOWUtOWRmNDZmMGNjMGE1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjAxMjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwMTIyVDAxMzEwOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWZkNThmYWFmNGVlYmNhYTUzMzZhZTc3N2JmOTRjODkwMDA0YzYwNWE4ZGE1ZWRiMWIxNWVlMjZjY2JjN2M3OTYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.GKBQrinih5vR7zMOSaF-25d3sHVa5xD0QkPzBeluu40"  />
-</div>
-
-###
-
-<br clear="both">
-
-<div align="center">
- 
-  <img src="https://img.shields.io/static/v1?message=bustak0975&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=plastic" height="33" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=lmbusta84@gmail.com&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=plastic" height="33" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=671485259&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=plastic" height="33" alt="whatsapp logo"  />
-</div>
-
-###
-
-<img align="right" height="200" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"  />
-
-###
